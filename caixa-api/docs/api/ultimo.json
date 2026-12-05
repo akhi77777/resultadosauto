@@ -1,6 +1,6 @@
 {
   "fonte": "Loterias CAIXA",
-  "atualizadoEm": "2026-12-03T11:13:26+00:00",
+  "atualizadoEm": "2026-12-05T04:32:04+00:00",
   "modalidades": {
     "megasena": {
       "acumulado": true,
@@ -635,25 +635,25 @@
       "valorTotalPremioFaixaUm": 0.0
     },
     "supersete": {
-      "numero": 929,
-      "dataApuracao": "02/12/2026",
+      "numero": 930,
+      "dataApuracao": "04/12/2026",
       "listaDezenas": [
         "4",
+        "0",
         "5",
         "0",
-        "2",
-        "0",
-        "3",
-        "4"
+        "4",
+        "4",
+        "2"
       ],
       "dezenasSorteadasOrdemSorteio": [
         "4",
+        "0",
         "5",
         "0",
-        "2",
-        "0",
-        "3",
-        "4"
+        "4",
+        "4",
+        "2"
       ],
       "listaRateioPremio": [
         {
@@ -665,37 +665,37 @@
         {
           "descricaoFaixa": "6 acertos",
           "faixa": 2,
-          "numeroDeGanhadores": 0,
-          "valorPremio": 0.0
+          "numeroDeGanhadores": 2,
+          "valorPremio": 10973.62
         },
         {
           "descricaoFaixa": "5 acertos",
           "faixa": 3,
           "numeroDeGanhadores": 28,
-          "valorPremio": 1026.55
+          "valorPremio": 1119.75
         },
         {
           "descricaoFaixa": "4 acertos",
           "faixa": 4,
-          "numeroDeGanhadores": 456,
-          "valorPremio": 63.03
+          "numeroDeGanhadores": 340,
+          "valorPremio": 92.21
         },
         {
           "descricaoFaixa": "3 acertos",
           "faixa": 5,
-          "numeroDeGanhadores": 3640,
+          "numeroDeGanhadores": 3660,
           "valorPremio": 6.0
         }
       ],
       "acumulado": true,
-      "numeroConcursoProximo": 930,
-      "dataProximoConcurso": "04/12/2026",
+      "numeroConcursoProximo": 931,
+      "dataProximoConcurso": "07/12/2026",
       "localSorteio": "Espaço da Sorte em SAO PAULO, SP",
-      "valorArrecadado": 487473.0,
+      "valorArrecadado": 527475.0,
       "valorAcumuladoConcurso_0_5": 0.0,
       "valorAcumuladoConcursoEspecial": 0.0,
-      "valorAcumuladoProximoConcurso": 923567.0,
-      "valorEstimadoProximoConcurso": 1000000.0,
+      "valorAcumuladoProximoConcurso": 1004041.6,
+      "valorEstimadoProximoConcurso": 1100000.0,
       "observacao": "",
       "tipoJogo": "SUPER_SETE",
       "fonteDados": "espelho-secundario",
