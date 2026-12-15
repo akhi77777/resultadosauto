@@ -1,0 +1,68 @@
+{
+  "numero": 934,
+  "dataApuracao": "14/12/2026",
+  "listaDezenas": [
+    "0",
+    "3",
+    "8",
+    "0",
+    "0",
+    "8",
+    "4"
+  ],
+  "dezenasSorteadasOrdemSorteio": [
+    "0",
+    "3",
+    "8",
+    "0",
+    "0",
+    "8",
+    "4"
+  ],
+  "listaRateioPremio": [
+    {
+      "descricaoFaixa": "7 acertos",
+      "faixa": 1,
+      "numeroDeGanhadores": 0,
+      "valorPremio": 0.0
+    },
+    {
+      "descricaoFaixa": "6 acertos",
+      "faixa": 2,
+      "numeroDeGanhadores": 0,
+      "valorPremio": 0.0
+    },
+    {
+      "descricaoFaixa": "5 acertos",
+      "faixa": 3,
+      "numeroDeGanhadores": 24,
+      "valorPremio": 1439.96
+    },
+    {
+      "descricaoFaixa": "4 acertos",
+      "faixa": 4,
+      "numeroDeGanhadores": 420,
+      "valorPremio": 82.28
+    },
+    {
+      "descricaoFaixa": "3 acertos",
+      "faixa": 5,
+      "numeroDeGanhadores": 4165,
+      "valorPremio": 6.0
+    }
+  ],
+  "acumulado": true,
+  "numeroConcursoProximo": 935,
+  "dataProximoConcurso": "16/12/2026",
+  "localSorteio": "Espaço da Sorte em SAO PAULO, SP",
+  "valorArrecadado": 583203.0,
+  "valorAcumuladoConcurso_0_5": 0.0,
+  "valorAcumuladoConcursoEspecial": 0.0,
+  "valorAcumuladoProximoConcurso": 1367001.97,
+  "valorEstimadoProximoConcurso": 1450000.0,
+  "observacao": "",
+  "tipoJogo": "SUPER_SETE",
+  "fonteDados": "espelho-secundario",
+  "origemDados": "https://loteriascaixa-api.herokuapp.com/api/supersete/latest",
+  "obtidoDiretamenteDaCaixa": false
+}
